@@ -1,0 +1,4 @@
+/* se llaman desde tailwind.config.js */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
